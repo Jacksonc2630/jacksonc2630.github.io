@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read a sign aloud with one button">
+  <title>InSight | Jackson Chen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to build plan</a>
+<header class="topbar">
+  <a class="brand" href="../index.html">Jackson Chen</a>
+  <nav aria-label="Main">
+    <a href="../index.html#education">Education</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="project-page" id="main-content">
+  <div class="project-layout">
+    <aside class="project-sidebar" aria-label="Project navigation">
+      <p class="sidebar-label">On this page</p>
+      <nav class="section-nav">
+        <a href="#overview">Overview</a>
+        <a href="#inputs">Capture and speech</a>
+        <a href="#build">A test set I can repeat</a>
+        <a href="#evaluation">How I’ll test it</a>
+        <a href="#next">Moving to glasses</a>
+      </nav>
+      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
+    </aside>
+
+    <article class="project-content">
+      <header class="project-header" id="overview">
+        <p class="eyebrow">Project plan</p>
+        <h1>InSight</h1>
+        <h2>Read a sign aloud with one button</h2>
+        <p class="project-lede">A printed sign is a small first test for camera glasses. I want someone to be able to aim, capture the text, and hear it again without having to find an onscreen control.</p>
+      </header>
+
+      <section class="project-section" id="inputs">
+        <h2>Capture and speech</h2>
+        <p>Start with a USB webcam and a laptop. Press a key to capture a frame, recognize the printed text locally, and speak it. Provide a silent mode for debugging and a way to replay the last successful read.</p>
+      </section>
+      <section class="project-section" id="build">
+        <h2>A test set I can repeat</h2>
+        <p>Photograph the same set of printed signs at several distances and under glare, uneven lighting, and motion blur. Save consented or self-made test images separately from live captures. Transcribe each sign by hand before running OCR.</p>
+      </section>
+      <section class="project-section" id="evaluation">
+        <h2>How I’ll test it</h2>
+        <p>Track word errors, empty reads, and time to first speech for each condition. Report failures alongside successful examples. Check that a blank frame does not repeat the previous sign as if it were new.</p>
+      </section>
+      <section class="project-section" id="next">
+        <h2>Moving to glasses</h2>
+        <p>Fit the USB camera in a printed mount, check the viewing angle, then repeat the sign tests using a physical trigger. Ask blind or low-vision collaborators about aiming and replay before expanding the vocabulary of cues. Street crossing and route guidance are outside this prototype.</p>
+      </section>
+      <p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">Open InSight on GitHub</a></p>
+    </article>
+  </div>
+</main>
+</body>
+</html>

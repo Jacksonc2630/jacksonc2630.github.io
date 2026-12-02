@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Which shapes survive on a small pin grid?">
+  <title>TactMaps | Jackson Chen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to build plan</a>
+<header class="topbar">
+  <a class="brand" href="../index.html">Jackson Chen</a>
+  <nav aria-label="Main">
+    <a href="../index.html#education">Education</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="project-page" id="main-content">
+  <div class="project-layout">
+    <aside class="project-sidebar" aria-label="Project navigation">
+      <p class="sidebar-label">On this page</p>
+      <nav class="section-nav">
+        <a href="#overview">Overview</a>
+        <a href="#inputs">First build</a>
+        <a href="#build">Fixtures and failure cases</a>
+        <a href="#evaluation">How I’ll test it</a>
+        <a href="#next">Hardware decision</a>
+      </nav>
+      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
+    </aside>
+
+    <article class="project-content">
+      <header class="project-header" id="overview">
+        <p class="eyebrow">Project plan</p>
+        <h1>TactMaps</h1>
+        <h2>Which shapes survive on a small pin grid?</h2>
+        <p class="project-lede">Before building a moving pin, I want to see what detail survives when a drawing becomes a few rows of dots. A doorway is a useful first check because closing the gap changes what the drawing means.</p>
+      </header>
+
+      <section class="project-section" id="inputs">
+        <h2>First build</h2>
+        <p>Start with a black-and-white drawing. Divide the full image into rectangular cells and raise a virtual pin when enough of its cell is black. Print the rows and export the same matrix as JSON so a future driver can read it.</p>
+      </section>
+      <section class="project-section" id="build">
+        <h2>Fixtures and failure cases</h2>
+        <p>Draw a room with a doorway, a diagonal, and two nearby parallel lines. Vary the grid size and coverage threshold. Record when the door disappears or two lines merge. Include blank, solid, and unevenly sized images.</p>
+      </section>
+      <section class="project-section" id="evaluation">
+        <h2>How I’ll test it</h2>
+        <p>Check the pin matrix against hand-labeled examples. Test that edge pixels are included and rotating an evenly divisible grid rotates its output. Compare two grid sizes on the same fixtures before choosing a pin count.</p>
+      </section>
+      <section class="project-section" id="next">
+        <h2>Hardware decision</h2>
+        <p>Build a single bench-mounted pin and measure travel, reset time, repeatability, and current before scaling up. Keep the simulator and driver separate. Co-design a small tactile recognition task with blind collaborators before drawing conclusions about readability.</p>
+      </section>
+      <p><a class="project-button" href="https://github.com/Jacksonc2630/TactMaps">Open TactMaps on GitHub</a></p>
+    </article>
+  </div>
+</main>
+</body>
+</html>

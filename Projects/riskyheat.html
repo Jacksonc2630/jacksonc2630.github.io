@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Can a simple forecast flag a hot day one day ahead?">
+  <title>RiskyHeat | Jackson Chen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to build plan</a>
+<header class="topbar">
+  <a class="brand" href="../index.html">Jackson Chen</a>
+  <nav aria-label="Main">
+    <a href="../index.html#education">Education</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#projects">Projects</a>
+    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main class="project-page" id="main-content">
+  <div class="project-layout">
+    <aside class="project-sidebar" aria-label="Project navigation">
+      <p class="sidebar-label">On this page</p>
+      <nav class="section-nav">
+        <a href="#overview">Overview</a>
+        <a href="#inputs">Baseline and inputs</a>
+        <a href="#build">First build</a>
+        <a href="#evaluation">How I’ll test it</a>
+        <a href="#next">When to add a map</a>
+      </nav>
+      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
+    </aside>
+
+    <article class="project-content">
+      <header class="project-header" id="overview">
+        <p class="eyebrow">Project plan</p>
+        <h1>RiskyHeat</h1>
+        <h2>Can a simple forecast flag a hot day one day ahead?</h2>
+        <p class="project-lede">I want to start with one NYC weather station. If a model cannot beat yesterday’s temperature there, adding a neighborhood map would give a weak forecast more precision than it deserves.</p>
+      </header>
+
+      <section class="project-section" id="inputs">
+        <h2>Baseline and inputs</h2>
+        <p>Pick one station with daily maximum temperatures and record its units, time zone, dates, and missing observations. Define a hot day using a threshold from the training years. Use only readings available by forecast time.</p>
+      </section>
+      <section class="project-section" id="build">
+        <h2>First build</h2>
+        <p>Create one row per calendar date with yesterday’s temperature, a seven-day trailing average, and tomorrow’s observed outcome. Split by whole summers in time order. Compare persistence with logistic regression before trying a neural network.</p>
+      </section>
+      <section class="project-section" id="evaluation">
+        <h2>How I’ll test it</h2>
+        <p>Keep the latest complete summer untouched until the end. Report hot days missed, false alarms, precision, and recall for each baseline with the number of hot days in the test set. Check missing dates and features that cross the split.</p>
+      </section>
+      <section class="project-section" id="next">
+        <h2>When to add a map</h2>
+        <p>Publish a dated evaluation table and a sample forecast with its uncertainty. Add neighborhood estimates only after finding local observations to test them against. A city weather station cannot validate a block-level warning.</p>
+      </section>
+      <p><a class="project-button" href="https://github.com/Jacksonc2630/RiskyHeat">Open RiskyHeat on GitHub</a></p>
+    </article>
+  </div>
+</main>
+</body>
+</html>
