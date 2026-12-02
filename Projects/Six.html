@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="demos/demo.css"><link rel="stylesheet" href="demos/tactile.css"></head>
+</head>
 <body><a class="skip-link" href="#simulator">Skip to the simulator</a>
 <header class="topbar">
   <a class="brand" href="../index.html">Jackson Chen</a>
@@ -37,19 +37,7 @@
         <p class="eyebrow">Development in progress</p>
         <h1>TactMaps</h1><p class="project-lede">What happens to a doorway when I turn a room drawing into just a few pins? I built this simulator to find out before choosing hardware.</p>
       </header>
-    <section class="project-section" id="simulator"><h2>Try a virtual pin grid</h2>
-<p>The example is a 16 by 8 room outline. Its doorway is in the bottom wall. Try four columns and two rows, then raise the coverage threshold and see which features disappear.</p>
-<form id="pin-form" novalidate>
-<label for="pbm"><strong>Source drawing (plain PBM)</strong></label>
-<p id="pbm-help">Start with P1, then width and height, followed by one separated 0 or 1 per pixel. Black pixels are 1. Use up to 65,536 pixels and 160,000 characters. Local files must also fit within 160,000 bytes. A # begins a comment through the end of its line. Each grid dimension must fit the drawing and cannot exceed 64 pins.</p>
-<textarea id="pbm" aria-describedby="pbm-help" rows="8" maxlength="160000" spellcheck="false"></textarea>
-<div class="demo-controls"><label>Open a local PBM <input id="pbm-file" type="file" accept=".pbm,.txt,text/plain,image/x-portable-bitmap"></label><button type="button" id="reset-grid">Restore doorway</button></div>
-<div class="demo-controls"><label>Columns <input id="cols" type="number" min="1" max="64" value="8"></label><label>Rows <input id="rows" type="number" min="1" max="64" value="4"></label><label>Black coverage (%) <input id="coverage" type="number" min="1" max="100" value="50"></label><button type="submit">Update grid</button></div>
-</form>
-<p id="pin-status" role="status"></p><canvas id="pins" width="112" height="56" hidden role="img" aria-label="Virtual pin grid"></canvas>
-<p>Large dark dots are raised pins. In the text view, # means raised and a period means lowered. Read each row from left to right, starting at the top.</p>
-<pre id="ascii" aria-label="Pin grid as text"></pre><details><summary>Show the same rows as JSON</summary><pre id="matrix" aria-label="Pin grid as JSON"></pre></details>
-<noscript><p>Enable JavaScript to adjust the pins. At the default 8 by 4 setting, the two center pins in the bottom row are lowered and the doorway stays open.</p></noscript></section>
+    <section class="project-section" id="simulator"><h2>Pin-grid prototype</h2><p>The simulator converts a black-and-white drawing into a virtual pin grid, with matching visual, text, and JSON output. On the sample room drawing, the two lowered pins in the bottom row preserve the doorway at the default 8 by 4 resolution.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/TactMaps">Open TactMaps on GitHub</a></p></section>
 <section class="project-section" id="plan"><h2>Build plan</h2>
 <p><strong>Start with a drawing.</strong> The simulator partitions the whole image into rectangular cells. A pin rises when the black area reaches the chosen percentage. Ties raise the pin. Uneven edges stay in the picture.</p>
 <p><strong>Find the smallest useful grid.</strong> Draw a doorway, a diagonal, and two nearby parallel lines. Change one setting at a time. Record the first resolution and threshold where the doorway closes or the two lines become one.</p>
@@ -61,5 +49,5 @@
 </article>
   </div>
 </main>
-<script type="module" src="demos/tactile-ui.mjs"></script></body>
+</body>
 </html>

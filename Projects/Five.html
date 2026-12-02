@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="project.css">
-<link rel="stylesheet" href="demos/demo.css"></head>
+</head>
 <body><a class="skip-link" href="#demo">Skip to the reader</a>
 <header class="topbar">
   <a class="brand" href="../index.html">Jackson Chen</a>
@@ -27,7 +27,7 @@
     <aside class="project-sidebar" aria-label="Project navigation">
       <p class="sidebar-label">On this page</p>
       <nav class="section-nav">
-        <a href="#overview">Overview</a><a href="#demo">Try the reader</a><a href="#plan">Build plan</a><a href="#evaluation">Test plan</a>
+        <a href="#overview">Overview</a><a href="#demo">Reader prototype</a><a href="#plan">Build plan</a><a href="#evaluation">Test plan</a>
       </nav>
       <a class="sidebar-back" href="../index.html#projects">← All projects</a>
     </aside>
@@ -37,20 +37,7 @@
         <p class="eyebrow">Development in progress</p>
         <h1>InSight</h1><p class="project-lede">I want to make a printed sign easier to read on demand. This first browser experiment turns the pixels in a block-letter sign into text you can play aloud.</p>
       </header>
-    <section class="project-section" id="demo">
-  <h2>Try the reader</h2>
-  <p>Choose a sign or open a local PNG or JPEG. Use a single line of dark, separated block letters on a light background. It recognizes E, I, N, O, P, S, T, and X. Ordinary print and handwriting are outside its scope. Use an image up to 4 MB and two megapixels, with neither side longer than 4,096 pixels.</p>
-  <div class="demo-controls">
-    <label>Example sign <select id="example"><option>EXIT</option><option>STOP</option><option>OPEN</option></select></label>
-    <button type="button" id="load">Use example</button>
-    <label>Use your own image <input type="file" id="file" accept="image/png,image/jpeg"></label>
-  </div>
-  <canvas id="sign" width="300" height="120" role="img" aria-label="Sign preview">Preview of the sign being read.</canvas>
-  <div class="demo-controls"><button type="button" id="recognize" disabled>Read image</button><button type="button" id="speak" disabled>Speak result</button><button type="button" id="stop" disabled>Stop speech</button></div>
-  <p><strong>Recognized text</strong> <output id="reading"></output></p>
-  <p id="status" role="status"></p>
-  <noscript><p>Enable JavaScript to try the reader. The build plan below also explains the experiment.</p></noscript>
-</section>
+    <section class="project-section" id="demo"><h2>Reader prototype</h2><p>The browser prototype reads a small alphabet of high-contrast block letters from a sample or a local PNG or JPEG. Images are processed locally. The browser can read a matched result aloud when speech is available.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">Open InSight on GitHub</a></p></section>
 <section class="project-section" id="plan"><h2>From a sign to a wearable reader</h2>
 <p><strong>First build.</strong> This demo separates letters at blank columns, compares each shape with eight block letters, and leaves uncertain shapes as question marks. Select Speak result to hear a fully matched sign. Recognition runs in this browser. If you choose to speak the text, your browser supplies the voice.</p>
 <p><strong>Next build.</strong> Capture a single still image from a stationary USB camera. Compare general-purpose optical character recognition with a hand transcription before putting the camera in a glasses frame. Add a physical capture button and a replay control, then ask blind and low-vision collaborators to try aiming it.</p></section>
@@ -61,5 +48,5 @@
 </article>
   </div>
 </main>
-<script type="module" src="demos/insight-ui.mjs"></script></body>
+</body>
 </html>
