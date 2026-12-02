@@ -15,7 +15,7 @@ I’m a computer science student at Princeton. I build tools for students and st
 Run `python -m http.server 8000` from the repository root and open [the homepage](http://localhost:8000/). The site is static HTML and CSS. Project pages share a stylesheet and keep their images under `Projects/assets/`.
 ## Projects in development
 
-The portfolio pages describe the prototypes and their build plans. Each project repository contains its own demo, tests, and setup instructions.
+The portfolio pages describe the prototypes and their build plans. Each project repository contains its implementation and setup instructions.
 
 - [InSight](https://github.com/Jacksonc2630/InSight)
 - [RiskyHeat](https://github.com/Jacksonc2630/RiskyHeat)

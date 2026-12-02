@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Try a local block-letter reader and explore the plan for wearable text recognition.">
+  <meta name="description" content="InSight is an experimental camera reader for printed signs, labels and room numbers.">
   <title>InSight | Jackson Chen</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,16 +35,16 @@
     <article class="project-content">
       <header class="project-header" id="overview">
         <p class="eyebrow">Development in progress</p>
-        <h1>InSight</h1><p class="project-lede">I want to make a printed sign easier to read on demand. This first browser experiment turns the pixels in a block-letter sign into text you can play aloud.</p>
+        <h1>InSight</h1><p class="project-lede">I want to make a printed sign easier to read on demand. My first goal is to read the words and numbers on a printed sign from a camera image.</p>
       </header>
-    <section class="project-section" id="demo"><h2>Reader prototype</h2><p>The browser prototype reads a small alphabet of high-contrast block letters from a sample or a local PNG or JPEG. Images are processed locally. The browser can read a matched result aloud when speech is available.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">Open InSight on GitHub</a></p></section>
+    <section class="project-section" id="demo"><h2>Reader prototype</h2><p>The reader uses OpenCV to capture a frame and a PyTorch model to find and read printed text. The first tests cover room numbers, labels, and classroom signs.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">Open InSight on GitHub</a></p></section>
 <section class="project-section" id="plan"><h2>From a sign to a wearable reader</h2>
-<p><strong>First build.</strong> This demo separates letters at blank columns, compares each shape with eight block letters, and leaves uncertain shapes as question marks. Select Speak result to hear a fully matched sign. Recognition runs in this browser. If you choose to speak the text, your browser supplies the voice.</p>
+<p><strong>First build.</strong> Check the reader on saved images and recorded clips with known text. Keep images on the device and leave uncertain readings out of the result.</p>
 <p><strong>Next build.</strong> Capture a single still image from a stationary USB camera. Compare general-purpose optical character recognition with a hand transcription before putting the camera in a glasses frame. Add a physical capture button and a replay control, then ask blind and low-vision collaborators to try aiming it.</p></section>
 <section class="project-section" id="evaluation"><h2>How I’ll evaluate it</h2>
-<p>I’ll use the same signs at several distances, then change the angle, lighting, and letter size one at a time. I’ll record word errors, empty reads, and the time from capture to first speech. I’ll keep failed captures in the results so it’s clear when the reader needs another attempt.</p>
+<p>I’ll use the same signs at several distances, then change the angle, lighting, and letter size one at a time. I’ll record word errors, empty reads, and the time from capture to text output. I’ll keep failed captures in the results so it’s clear when the reader needs another attempt.</p>
 <p>This is a reading experiment. It cannot identify safe routes, interpret traffic signals, or tell someone when to cross a street.</p>
-<p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">InSight repository</a></p></section>
+</section>
 </article>
   </div>
 </main>
