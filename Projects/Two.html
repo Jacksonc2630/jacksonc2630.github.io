@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Where do heat exposure, social vulnerability, and limited cooling resources overlap in New York City? I developed a Python geospatial workflow that combines modeled Wet Bulb Globe Temperature, social vulnerability, and infrastructure density into a Composite Heat Vulnerability Index. The analysis identifies the Bronx as a concentration of overlapping disadvantages, with additional areas of concern in East Flatbush, western Queens, and northern Brooklyn. The resulting maps help examine where adaptation resources may be needed, while weak component correlations show why heat vulnerability cannot be explained by a single factor.">
+<meta name="description" content="I built these maps to answer a question about my city. Where do hot neighborhoods also have fewer places to cool down? The Bronx had the highest average score in my index.">
 <title>Mapping Heat Vulnerability and Cooling Gaps in NYC | Jackson Chen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:wght@500;600&amp;display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a></nav></header>
 <main class="project-page" id="main-content"><div class="project-layout">
 <aside class="project-sidebar" aria-label="Project navigation"><p class="sidebar-label">On this page</p><nav class="section-nav"><a href="#overview">Summary</a><a href="#significance">Why it matters</a><a href="#approach">Approach + figures</a><a href="#heat-exposure">Heat exposure</a><a href="#cooling-resources">Cooling resources</a><a href="#composite-index">Composite index</a><a href="#results">Results</a><a href="#lessons">Next steps</a><a href="#resources">Code</a></nav><a class="sidebar-back" href="../index.html#projects">← All projects</a></aside>
-<article class="project-content"><header class="project-header" id="overview"><p class="eyebrow">Geospatial research · AI assisted</p><h1>Mapping Heat Vulnerability and Cooling Gaps in NYC</h1><p class="abstract-label">Summary</p><p class="project-lede">Where do heat exposure, social vulnerability, and limited cooling resources overlap in New York City? I developed a Python geospatial workflow that combines modeled Wet Bulb Globe Temperature, social vulnerability, and infrastructure density into a Composite Heat Vulnerability Index. The analysis identifies the Bronx as a concentration of overlapping disadvantages, with additional areas of concern in East Flatbush, western Queens, and northern Brooklyn. The resulting maps help examine where adaptation resources may be needed, while weak component correlations show why heat vulnerability cannot be explained by a single factor.</p>
+<article class="project-content"><header class="project-header" id="overview"><p class="eyebrow">Geospatial research · AI assisted</p><h1>Mapping Heat Vulnerability and Cooling Gaps in NYC</h1><p class="abstract-label">Summary</p><p class="project-lede">I built these maps to answer a question about my city. Where do hot neighborhoods also have fewer places to cool down? The Bronx had the highest average score in my index. Looking at the heat, social vulnerability, and infrastructure maps separately helps explain what drives that score.</p>
 <ul class="project-facts"><li><strong>3 dimensions</strong><span>Heat, vulnerability, capacity</span></li>
 <li><strong>8 stages</strong><span>Python workflow</span></li>
 <li><strong>5 boroughs</strong><span>Spatial comparison</span></li></ul><ul class="tool-list" aria-label="Tools and methods"><li>Python</li>
@@ -55,7 +55,7 @@
 
 <section class="project-section" id="lessons"><h2>Interpretation and next steps</h2><p>The index is a relative screening measure, not a validated prediction of illness or a probability of harm. A score of 0.9 does not mean a 90% chance of a heat-related event. Equal component weights are a modeling choice, and the weak correlations do not establish that infrastructure alone determines heat vulnerability.</p>
 <p>The current code assigns borough-level SVI to neighborhoods, masking variation within boroughs. The neighborhood heat layer uses simulated estimates derived from coarse climate inputs. Outdoor cooling centers are excluded from the composite index, and resource density cannot capture travel time, hours, accessibility, or capacity. Historical and present-day boundaries also differ.</p>
-<p>A stronger next version would use population-weighted neighborhood SVI, higher-resolution climate inputs, accessible travel routes and facility schedules, and sensitivity tests for the index weights. Reproducing every figure from one versioned dataset would make comparisons easier to audit.</p></section>
+<p>The first thing I would change is the social vulnerability layer. Two neighborhoods in the same borough currently get the same value. I would calculate that value from smaller areas, then check how many neighborhoods change rank.</p></section>
 
 
 
