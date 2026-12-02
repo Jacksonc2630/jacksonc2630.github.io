@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jackson Chen | Portfolio</title>
-  <meta name="description" content="Portfolio of Jackson Chen: education, experience, and projects.">
+  <meta name="description" content="Jackson Chen builds student software at Princeton and studies how heat exposure varies across communities. Explore his maps, code, and wearable prototypes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
   <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
 </svg>
 <header class="topbar">
-  <a class="brand" href="index.html">Portfolio</a>
+  <a class="brand" href="index.html">Jackson Chen</a>
   <nav aria-label="Main">
     <a href="index.html#education">Education</a>
     <a href="index.html#experience">Experience</a>
@@ -35,13 +35,14 @@
 <main id="top">
   <section class="hero">
     <h1>Jackson Chen</h1>
-    <p class="about-copy">Hello! I'm a first-generation Computer Science student at Princeton who loves building technology (specifically assistive technology and predictive analytics for vulnerability assessment modeling) that makes a real difference. Growing up without access to many of these tools is what fuels my drive to build things that matter.</p>
+    <p class="about-copy">I'm a first-generation computer science student at Princeton. I grew up without access to many of the tools I wanted to use. That’s part of why I build assistive technology and why I study who has access to cooling when a city gets hot.</p>
+    <p><a href="#projects">Explore my projects</a></p>
   </section>
 
   <section id="education">
     <h2>Education</h2>
     <div class="entry">
-      <div class="entry-head"><h3>Princeton University</h3><span class="muted">2026 - 2030</span></div>
+      <div class="entry-head"><h3>Princeton University</h3><span class="muted">Expected May 2030</span></div>
       <ul>
         <li>A.B. in Computer Science</li>
         <li>Intended Minors: Statistics and Machine Learning, Urban Studies</li>
@@ -53,19 +54,19 @@
   <section id="experience">
     <h2>Experience</h2>
     <div class="entry">
-      <div class="entry-head"><h3>Software Developer, Hoagie.io</h3><span class="muted">September 2026 - Present</span></div>
-      <ul><li>Develop and maintain HoagiePlan, a student planning platform used by 1,000+ Princeton students, with Next.js, React, TypeScript, Django, and PostgreSQL.</li></ul>
-      <ul><li>Built calendar time-blocking and scheduling interfaces, implemented time filters, and tested edge cases to prevent overlapping classes.</li></ul>
+      <div class="entry-head"><h3>Full-Stack Software Developer, Hoagie.io</h3><span class="muted">September 2026 - Present</span></div>
+      <ul><li>I work on HoagiePlan, the course planner used by more than 1,000 Princeton students.</li></ul>
+      <ul><li>I built time filters and calendar controls so students can block off time and check for class conflicts.</li></ul>
     </div>
     <div class="entry">
-      <div class="entry-head"><h3>Research Intern (Project Lead), SparkLabNYC</h3><span class="muted">May 2025 - June 2026</span></div>
+      <div class="entry-head"><h3>Research Intern (Project Lead), NYC Spark Lab</h3><span class="muted">May 2025 - June 2026</span></div>
       <ul><li>Led computational analysis of hazardous heat exposure across 484 Native territories, using R to integrate spatial boundaries, climate records (1982–2020), and population data.</li></ul>
       <ul><li>Generated maps and statistical summaries identifying rising hazardous-heat days in 177 territories and presented findings at an associate fair of the International Science and Engineering Fair.</li></ul>
       <ul><li>Redesigned the lab wiki to organize technical documentation and improve access to project resources for researchers.</li></ul>
     </div>
     <div class="entry">
       <div class="entry-head"><h3>Machine Learning Researcher (Volunteer), NYU mLab</h3><span class="muted">April 2025 - July 2025</span></div>
-      <ul><li>Annotated network traffic data and mapped domain activity to iOS applications, improving training data quality for RouterSense.AI's behavioral analysis model.</li></ul>
+      <ul><li>Annotated network traffic data and matched domains to iOS apps to build labeled examples for RouterSense.AI.</li></ul>
       <ul><li>Tested and evaluated ML models within a data pipeline built for network-based behavioral analysis.</li></ul>
     </div>
   </section>
@@ -79,7 +80,7 @@
       </div>
       <div class="skill-group">
         <h3>Frameworks & Tools</h3>
-        <ul class="tags"><li>React</li><li>React Native</li><li>Next.js</li><li>Django</li><li>Tailwind CSS</li><li>PostgreSQL</li><li>Git</li><li>GitHub</li><li>OpenCV</li><li>Agentic Workflows</li><li>REST APIs</li><li>MATLAB</li><li>GIS</li><li>AWS Cloud</li><li>Linux</li><li>PyTorch</li></ul>
+        <ul class="tags"><li>React</li><li>React Native</li><li>Next.js</li><li>Django</li><li>Tailwind CSS</li><li>PostgreSQL</li><li>Git</li><li>GitHub</li><li>OpenCV</li><li>Agentic Workflows</li><li>REST APIs</li><li>MATLAB</li><li>GIS</li><li>ArcGIS</li><li>AWS Cloud</li><li>Linux</li><li>PyTorch</li><li>scikit-learn</li></ul>
       </div>
       <div class="skill-group">
         <h3>Machine Learning</h3>
@@ -89,77 +90,79 @@
   </section>
 
   <section id="projects">
-      <h2>Personal Technical Projects</h2>
+      <h2>Selected projects</h2>
     <div class="grid">
 
       <article class="card">
         <h3><a href="Projects/One.html">Mapping Unequal Heat Exposure on Native Lands</a></h3>
-        <p>Investigates hazardous heat exposure across Native American territories using climate estimates and population data. R workflows support territory-level maps, population-weighted exposure estimates, and comparisons with surrounding states.</p>
-          <p class="project-note">Research · Project lead, SparkLabNYC</p>
+        <p>I analyzed heat records for 484 Native territories. Among the 476 with population estimates above zero, 177 saw an increase in hazardous-heat days over the study period.</p>
+          <p class="project-note">Research · Project lead, NYC Spark Lab</p>
           <p class="project-note">Mentored by Dr. Robbie M. Parks</p>
           <ul class="tags"><li>Academic Research</li><li>R</li><li>GIS</li><li>Data Cleaning & Visualization</li></ul>
           <div class="links">
-            <a href="Projects/One.html">More details</a>
+            <a href="Projects/One.html">Read case study</a>
             <a href="https://github.com/Jacksonc2630/HazardousHeatExposureinNativeLands" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
 
         <article class="card">
           <h3><a href="Projects/Two.html">Mapping Heat Vulnerability and Cooling Gaps in NYC</a></h3>
-          <p>An eight-stage Python workflow exploring heat exposure, social vulnerability, and cooling infrastructure density across NYC. Component maps and a composite index support exploratory comparisons with historical redlining patterns.</p>
+          <p>I mapped where NYC neighborhoods score high on heat vulnerability and where cooling resources are sparse. The maps let you look at each part of the index separately.</p>
           <p class="project-note">Personal Project</p>
           <p class="project-note project-note-ai">AI Assisted</p>
           <ul class="tags"><li>Python</li><li>Geospatial analysis</li><li>Urban Environmental Studies</li><li>Data Pipeline</li><li>Data Science</li></ul>
           <div class="links">
-            <a href="Projects/Two.html">More details</a>
+            <a href="Projects/Two.html">Read case study</a>
             <a href="https://github.com/Jacksonc2630/AccessUrbanHeatAdaptationNYC" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
 
         <article class="card">
           <h3><a href="Projects/Three.html">COGO: Wearable Safety System for Construction Workers</a></h3>
-          <p>An Arduino/C++ watch and helmet prototype for construction workers, demonstrating distance sensing, sound warnings, automatic lighting, and force-triggered alerts.</p>
-          <p class="project-note">Award winner · 1st place, NYU Tandon IESOSC<br>Interviewed a construction manager for feedback on the concept and its potential workplace use.</p>
+          <p>I wrote the Arduino firmware for a student-built watch and helmet. A worker could press one button to check distance, and the helmet could sound a buzzer when a force sensor was pressed.</p>
+          <p class="project-note">Award winner · 1st place, NYU Tandon IESOSC mini hackathon<br>Interviewed a construction manager for feedback on the concept and its potential workplace use.</p>
           <p class="project-note">Mentored by Dr. Sameer Upadhye, Ishika Vaish, Kiruthiga Chandra Shekar, and Govind Nair.</p>
           <ul class="tags"><li>C++</li><li>Arduino</li><li>Embedded Systems</li></ul>
           <div class="links">
-            <a href="Projects/Three.html">More details</a>
+            <a href="Projects/Three.html">Read case study</a>
             <a href="https://github.com/Jacksonc2630/ConstructionWorkersOnTheGo" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
+    </div>
+  </section>
+  <section id="in-development">
+    <h2>Projects in development</h2>
+    <div class="grid">
 
         <article class="card">
           <h3><a href="Projects/Four.html">RiskyHeat</a></h3>
-          <p>Open-source machine learning model that predicts extreme heat exposure at the neighborhood level, including composite metrics and an early-warning tool.</p>
-          <p class="project-note">TBD - 2026</p>
+          <p>The historical explorer compares heat and vulnerability across NYC boroughs. The next step is testing a next-day forecast.</p>
           <p class="project-note project-note-ai">In Development (AI Assisted)</p>
-          <ul class="tags"><li>Python</li><li>PyTorch</li><li>AWS Cloud</li><li>Next.js</li><li>Geopandas</li></ul>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>AWS Cloud</li><li>Next.js</li><li>GeoPandas</li></ul>
           <div class="links">
-            <a href="Projects/Four.html">More details</a>
+            <a href="Projects/Four.html">Read build plan</a>
             <a href="https://github.com/Jacksonc2630/RiskyHeat" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
 
         <article class="card">
           <h3><a href="Projects/Five.html">InSight</a></h3>
-          <p>Camera glasses that read text aloud and detect crosswalks, curbs, and walk signals, describing the scene to visually impaired users.</p>
-          <p class="project-note">TBD - 2026</p>
-          <p class="project-note">In Development (Mentor TBD)</p>
-          <ul class="tags"><li>Python</li><li>OpenCv</li><li>OCR</li><li>Prototyping</li></ul>
+          <p>A camera reader for printed signs, labels, and room numbers. The plan starts with saved images before moving to a wearable camera.</p>
+          <p class="project-note">Reader prototype in development</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>OCR</li><li>Prototyping</li></ul>
           <div class="links">
-            <a href="Projects/Five.html">More details</a>
+            <a href="Projects/Five.html">Read build plan</a>
             <a href="https://github.com/Jacksonc2630/InSight" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
 
         <article class="card">
           <h3><a href="Projects/Six.html">TactMaps</a></h3>
-          <p>A tablet-style device that converts camera input into raised tactile output, letting users feel text and spatial layouts.</p>
-          <p class="project-note">TBD - 2027</p>
-          <p class="project-note">Planned as the continuation of InSight using the same open-source framework (Mentor TBD)</p>
-          <ul class="tags"><li>Python</li><li>OpenCv</li><li>OCR</li><li>Prototyping</li></ul>
+          <p>A pin-grid simulator shows which parts of a drawing survive at different resolutions.</p>
+          <p class="project-note">Planned tactile display</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>OCR</li><li>Prototyping</li></ul>
           <div class="links">
-            <a href="Projects/Six.html">More details</a>
+            <a href="Projects/Six.html">Read build plan</a>
             <a href="https://github.com/Jacksonc2630/TactMaps" target="_blank" rel="noopener"><svg class="i"><use href="#github"/></svg> Code</a>
           </div>
         </article>
