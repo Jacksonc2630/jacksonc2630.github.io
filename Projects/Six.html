@@ -1,53 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Try a pin-grid simulator and see how coarse a drawing can get before its doorway disappears.">
-  <title>TactMaps | Jackson Chen</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="project.css">
+  <meta charset="utf-8">
+  <title>Project page moved</title>
+  <link rel="canonical" href="tactmaps.html">
+  <script>location.replace("tactmaps.html" + location.search + location.hash);</script>
 </head>
-<body><a class="skip-link" href="#simulator">Skip to the simulator</a>
-<header class="topbar">
-  <a class="brand" href="../index.html">Jackson Chen</a>
-  <nav aria-label="Main">
-    <a href="../index.html#education">Education</a>
-    <a href="../index.html#experience">Experience</a>
-    <a href="../index.html#projects">Projects</a>
-    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-</header>
-
-<main class="project-page">
-  <div class="project-layout">
-    <aside class="project-sidebar" aria-label="Project navigation">
-      <p class="sidebar-label">On this page</p>
-      <nav class="section-nav">
-        <a href="#overview">Overview</a><a href="#simulator">Pin simulator</a><a href="#plan">Build plan</a><a href="#hardware">Hardware tests</a>
-      </nav>
-      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
-    </aside>
-
-    <article class="project-content">
-      <header class="project-header" id="overview">
-        <p class="eyebrow">Development in progress</p>
-        <h1>TactMaps</h1><p class="project-lede">What happens to a doorway when I turn a room drawing into just a few pins? I built this simulator to find out before choosing hardware.</p>
-      </header>
-    <section class="project-section" id="simulator"><h2>Pin-grid prototype</h2><p>The simulator converts a black-and-white drawing into a virtual pin grid, with matching visual, text, and JSON output. On the sample room drawing, the two lowered pins in the bottom row preserve the doorway at the default 8 by 4 resolution.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/TactMaps">Open TactMaps on GitHub</a></p></section>
-<section class="project-section" id="plan"><h2>Build plan</h2>
-<p><strong>Start with a drawing.</strong> The simulator partitions the whole image into rectangular cells. A pin rises when the black area reaches the chosen percentage. Ties raise the pin. Uneven edges stay in the picture.</p>
-<p><strong>Find the smallest useful grid.</strong> Draw a doorway, a diagonal, and two nearby parallel lines. Change one setting at a time. Record the first resolution and threshold where the doorway closes or the two lines become one.</p>
-<p><strong>Check the conversion.</strong> Compare hand-drawn examples with expected pin rows. For random images, compare cell-by-cell counts against a second calculation that assigns each source pixel directly to a pin.</p></section>
-<section class="project-section" id="hardware"><h2>Before building a full display</h2>
-<p>I would begin with one bench-mounted pin and measure travel, current, and reset time. Then I’d try a small row and see whether repeated commands move the intended pins reliably. The JSON output gives that future driver a simple input.</p>
-<p>A screen can show that a gap survived conversion. To learn whether someone can recognize it by touch, I need a physical prototype and a recognition task designed with blind collaborators.</p>
-<p><a class="project-button" href="https://github.com/Jacksonc2630/TactMaps">TactMaps repository</a></p></section>
-</article>
-  </div>
-</main>
+<body>
+  <p><a href="tactmaps.html">Continue to the project page</a></p>
 </body>
 </html>

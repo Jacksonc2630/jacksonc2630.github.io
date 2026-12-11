@@ -1,52 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="InSight is an experimental camera reader for printed signs, labels and room numbers.">
-  <title>InSight | Jackson Chen</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="project.css">
+  <meta charset="utf-8">
+  <title>Project page moved</title>
+  <link rel="canonical" href="insight.html">
+  <script>location.replace("insight.html" + location.search + location.hash);</script>
 </head>
-<body><a class="skip-link" href="#demo">Skip to the reader</a>
-<header class="topbar">
-  <a class="brand" href="../index.html">Jackson Chen</a>
-  <nav aria-label="Main">
-    <a href="../index.html#education">Education</a>
-    <a href="../index.html#experience">Experience</a>
-    <a href="../index.html#projects">Projects</a>
-    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-</header>
-
-<main class="project-page">
-  <div class="project-layout">
-    <aside class="project-sidebar" aria-label="Project navigation">
-      <p class="sidebar-label">On this page</p>
-      <nav class="section-nav">
-        <a href="#overview">Overview</a><a href="#demo">Reader prototype</a><a href="#plan">Build plan</a><a href="#evaluation">Test plan</a>
-      </nav>
-      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
-    </aside>
-
-    <article class="project-content">
-      <header class="project-header" id="overview">
-        <p class="eyebrow">Development in progress</p>
-        <h1>InSight</h1><p class="project-lede">I want to make a printed sign easier to read on demand. My first goal is to read the words and numbers on a printed sign from a camera image.</p>
-      </header>
-    <section class="project-section" id="demo"><h2>Reader prototype</h2><p>The reader uses OpenCV to capture a frame and a PyTorch model to find and read printed text. The first tests cover room numbers, labels, and classroom signs.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/InSight">Open InSight on GitHub</a></p></section>
-<section class="project-section" id="plan"><h2>From a sign to a wearable reader</h2>
-<p><strong>First build.</strong> Check the reader on saved images and recorded clips with known text. Keep images on the device and leave uncertain readings out of the result.</p>
-<p><strong>Next build.</strong> Capture a single still image from a stationary USB camera. Compare general-purpose optical character recognition with a hand transcription before putting the camera in a glasses frame. Add a physical capture button and a replay control, then ask blind and low-vision collaborators to try aiming it.</p></section>
-<section class="project-section" id="evaluation"><h2>How I’ll evaluate it</h2>
-<p>I’ll use the same signs at several distances, then change the angle, lighting, and letter size one at a time. I’ll record word errors, empty reads, and the time from capture to text output. I’ll keep failed captures in the results so it’s clear when the reader needs another attempt.</p>
-<p>This is a reading experiment. It cannot identify safe routes, interpret traffic signals, or tell someone when to cross a street.</p>
-</section>
-</article>
-  </div>
-</main>
+<body>
+  <p><a href="insight.html">Continue to the project page</a></p>
 </body>
 </html>

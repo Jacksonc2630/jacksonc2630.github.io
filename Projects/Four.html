@@ -1,54 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore four historical heat measures across New York City boroughs, then see the plan for a forecasting experiment.">
-  <title>RiskyHeat | Jackson Chen</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="project.css">
+  <meta charset="utf-8">
+  <title>Project page moved</title>
+  <link rel="canonical" href="riskyheat.html">
+  <script>location.replace("riskyheat.html" + location.search + location.hash);</script>
 </head>
-<body><a class="skip-link" href="#explore">Skip to the borough comparison</a>
-<header class="topbar">
-  <a class="brand" href="../index.html">Jackson Chen</a>
-  <nav aria-label="Main">
-    <a href="../index.html#education">Education</a>
-    <a href="../index.html#experience">Experience</a>
-    <a href="../index.html#projects">Projects</a>
-    <a href="https://github.com/Jacksonc2630" target="_blank" rel="noopener">GitHub</a>
-  </nav>
-</header>
-
-<main class="project-page">
-  <div class="project-layout">
-    <aside class="project-sidebar" aria-label="Project navigation">
-      <p class="sidebar-label">On this page</p>
-      <nav class="section-nav">
-        <a href="#overview">Overview</a><a href="#explore">Historical borough comparison</a><a href="#data">Data notes</a><a href="#plan">Forecast plan</a>
-      </nav>
-      <a class="sidebar-back" href="../index.html#projects">← All projects</a>
-    </aside>
-
-    <article class="project-content">
-      <header class="project-header" id="overview">
-        <p class="eyebrow">Development in progress</p>
-        <h1>RiskyHeat</h1><p class="project-lede">Does the borough with the highest modeled heat also have the highest vulnerability score? Manhattan had the highest modeled summer heat in my NYC study. The Bronx had the highest composite vulnerability score. Use the table to see how the other boroughs compare.</p>
-      </header>
-    <section class="project-section" id="explore"><h2>Historical borough comparison</h2><p>The historical explorer compares modeled heat, social vulnerability, adaptive capacity, and the composite index. Manhattan had the highest mean modeled summer heat at 17.5267 °C WBGT. The Bronx had the highest mean composite score at 0.8610.</p><p><a class="project-button" href="https://github.com/Jacksonc2630/RiskyHeat">Open RiskyHeat on GitHub</a></p></section>
-<section class="project-section" id="data"><h2>What these numbers measure</h2>
-<p>These four measures come from my earlier <a href="Two.html">NYC heat vulnerability project</a>. Modeled summer heat uses a wet-bulb globe temperature estimate. Social vulnerability and cooling infrastructure help explain why two places with similar temperatures can have different composite scores.</p>
-<p>These borough means summarize the neighborhoods in the analysis. The heat layer uses simulated local estimates from coarser inputs. Social vulnerability is constant within each borough in this model. The composite score compares places within this dataset and does not estimate anyone’s probability of illness.</p>
-<p><a class="project-button" href="https://github.com/Jacksonc2630/AccessUrbanHeatAdaptationNYC/blob/8fa2ecbed50ff8a429c447a30a5fdc0e25caa43d/Outputs/Statistics/borough_summary.csv">Open the study data</a></p></section>
-<section class="project-section" id="plan"><h2>Build plan for a heat forecast</h2>
-<p><strong>Define the target.</strong> Start with one NYC weather station. Document daily maximum temperature, units, missing dates, and observation time. Pick a hot-day threshold using training years only. The borough comparison uses historical estimates.</p>
-<p><strong>Build a baseline.</strong> Predict tomorrow’s hot-day status from today’s observation, then try a logistic regression using recent temperatures. Use only readings available when the forecast is made. Split the data by whole summers in chronological order.</p>
-<p><strong>Evaluate.</strong> Hold out the latest complete summer. Compare missed hot days and false alarms, report precision and recall with the number of observed hot days, and inspect the dates where either method fails. I would only extend this to neighborhoods after finding local observations that can test a neighborhood forecast.</p>
-<p><a class="project-button" href="https://github.com/Jacksonc2630/RiskyHeat">RiskyHeat repository</a></p></section>
-</article>
-  </div>
-</main>
+<body>
+  <p><a href="riskyheat.html">Continue to the project page</a></p>
 </body>
 </html>
