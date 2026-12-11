@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Jackson Chen</title>
+  <link rel="stylesheet" href="/docs/website-materials/site.css">
+  <script>
+    const oldPath = location.pathname;
+    const numberedPages = {
+      One: 'native-lands-heat-exposure',
+      Two: 'nyc-heat-vulnerability',
+      Three: 'cogo',
+      Four: 'riskyheat',
+      Five: 'insight',
+      Six: 'tactmaps'
+    };
+    const oldNumberedPage = oldPath.match(/^\/Projects\/(One|Two|Three|Four|Five|Six)\.html$/);
+    let destination;
+
+    if (oldPath === '/Resume.pdf') {
+      destination = '/docs/website-materials/resume.pdf';
+    } else if (oldNumberedPage) {
+      destination = '/projects/' + numberedPages[oldNumberedPage[1]] + '.html';
+    } else if (/^\/Projects\/[a-z0-9-]+\.html$/.test(oldPath) ||
+               /^\/Projects\/assets\/[a-z0-9-]+\.webp$/.test(oldPath)) {
+      destination = oldPath.replace('/Projects/', '/projects/');
+    }
+
+    if (destination) {
+      location.replace(destination + location.search + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <h1>Page not found</h1>
+      <p><a href="/">Portfolio</a> · <a href="/projects.html">All Projects</a> · <a href="/docs/website-materials/resume.pdf">Resume</a></p>
+    </header>
+  </main>
+</body>
+</html>
