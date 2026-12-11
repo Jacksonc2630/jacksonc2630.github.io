@@ -13,9 +13,10 @@ I’m a computer science student at Princeton. I build tools for students and st
 ## View the site locally
 
 Run `python -m http.server 8000` from the repository root and open [the homepage](http://localhost:8000/). The site is static HTML and CSS. Project pages share a stylesheet and keep their images under `Projects/assets/`.
-## Projects in development
 
-The portfolio pages describe the prototypes and their build plans. Each project repository contains its implementation and setup instructions.
+## All projects
+
+The [project index](projects.html) lists finished case studies, ongoing prototypes, and two planned projects: [Campus New Tab](Projects/campus-new-tab.html) and the [3D Campus Walkthrough](Projects/3d-campus-walkthrough.html). The prototype repositories contain their setup instructions.
 
 - [InSight](https://github.com/Jacksonc2630/InSight)
 - [RiskyHeat](https://github.com/Jacksonc2630/RiskyHeat)
