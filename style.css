@@ -189,7 +189,18 @@ h2 {
 
 .card iframe { border: 0; border-radius: 4px; }
 
-/* ---------- Footer ---------- */
+.archive-link { margin-top: 1rem; }
+.archive-link a,
+.project-brief .hero a { color: var(--accent); text-decoration: underline; }
+
+nav [aria-current="page"] { color: var(--text); font-weight: 600; }
+
+.project-brief { max-width: 70ch; }
+.project-brief .hero h1 { margin-top: 1rem; }
+.project-brief .hero h1::after { content: none; }
+.project-brief .hero .project-note { display: inline-block; margin-bottom: 0.75rem; }
+
+ /* ---------- Footer ---------- */
 footer {
   text-align: center;
   padding: 2rem 2rem;
