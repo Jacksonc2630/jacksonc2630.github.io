@@ -1,74 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>All Projects | Jackson Chen</title>
-  <meta name="description" content="Finished case studies, ongoing prototypes, and planned experiments by Jackson Chen.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="docs/website-materials/site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project index | Jackson Chen</title>
+  <meta name="description" content="Research, hardware, accessibility experiments and campus tools by Jackson Chen.">
+  <link rel="stylesheet" href="assets/journal.css">
+  <link rel="icon" href="assets/mark.svg">
+  <script defer src="assets/journal.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="index.html">Jackson Chen</a>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="index.html"><img src="assets/mark.svg" width="30" height="30" alt="">Jackson Chen</a>
   <nav aria-label="Main">
-    <a href="index.html#projects">Selected Work</a>
-    <a href="projects.html" aria-current="page">All Projects</a>
-    <a href="docs/website-materials/resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a href="index.html#projects">Work</a>
+    <a href="projects.html">Index</a>
+    <a href="index.html#about">About</a>
+    <a href="docs/website-materials/resume.pdf">Résumé ↗</a>
   </nav>
 </header>
-<main>
-  <section class="hero"><h1>All Projects</h1></section>
-  <section id="finished" aria-labelledby="finished-heading">
-    <h2 id="finished-heading">Finished Projects</h2>
-    <div class="grid">
-      <article class="card">
-        <h3><a href="projects/native-lands-heat-exposure.html">Heat Exposure on Native Lands</a></h3>
-        <p>I mapped how hazardous heat days changed across Native territories and compared those changes with surrounding states.</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/nyc-heat-vulnerability.html">NYC Heat Vulnerability</a></h3>
-        <p>I mapped heat, social vulnerability, and cooling resources across NYC neighborhoods.</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/cogo.html">COGO Wearable Safety Prototype</a></h3>
-        <p>I wrote Arduino firmware for our team's construction safety watch and helmet.</p>
-      </article>
-    </div>
+<main id="main-content">
+<div class="archive">
+  <h1>Project index</h1>
+  <label hidden>Show by topic &nbsp;
+    <select>
+      <option>All topics</option>
+      <option>Climate research</option>
+      <option>Urban data</option>
+      <option>Embedded systems</option>
+      <option>Accessibility</option>
+      <option>Campus tools</option>
+    </select>
+  </label>
+  <p role="status"></p>
+  <section>
+    <h2 id="finished-heading">Finished work</h2>
+    <a href="projects/native-lands-heat-exposure.html">
+      <span class="label">Climate research</span>
+      <h3>Heat on Native lands</h3>
+      <span>I compared 39 years of heat records with state averages to see which local changes they missed.</span>
+    </a>
+    <a href="projects/nyc-heat-vulnerability.html">
+      <span class="label">Urban data</span>
+      <h3>Where New York cools down</h3>
+      <span>I put cooling centers and green spaces on the map alongside estimates of summer heat across NYC.</span>
+    </a>
+    <a href="projects/cogo.html">
+      <span class="label">Embedded systems</span>
+      <h3>COGO</h3>
+      <span>Our team built a watch and a hard hat. I wrote the firmware, starting with a single button for checking distance.</span>
+    </a>
   </section>
-  <section id="ongoing" aria-labelledby="ongoing-heading">
-    <h2 id="ongoing-heading">Ongoing Projects</h2>
-    <div class="grid">
-      <article class="card">
-        <h3><a href="projects/campus-new-tab.html">Campus New Tab</a></h3>
-        <p>A Chrome extension that brings campus links, a calendar shortcut, and a separate lo-fi listening tab together.</p>
-        <p class="project-note">Planned</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/3d-campus-walkthrough.html">3D Campus Walkthrough</a></h3>
-        <p>An experiment in turning phone photos of one Princeton space into a browser walkthrough.</p>
-        <p class="project-note">Planned</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/tactmaps.html">TactMaps</a></h3>
-        <p>A simulator that shows which details in a drawing survive on a virtual pin grid.</p>
-        <p class="project-note">Simulator available · Hardware on hold</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/insight.html">InSight</a></h3>
-        <p>A camera reader prototype for printed signs, labels, and room numbers.</p>
-        <p class="project-note">Reader prototype · Wearable testing on hold</p>
-      </article>
-      <article class="card">
-        <h3><a href="projects/riskyheat.html">RiskyHeat</a></h3>
-        <p>A historical explorer for comparing heat and vulnerability across NYC boroughs.</p>
-        <p class="project-note">Historical explorer · Forecasting on hold</p>
-      </article>
-    </div>
+  <section>
+    <h2 id="ongoing-heading">Prototypes</h2>
+    <a href="projects/tactmaps.html">
+      <span class="label">Accessibility</span>
+      <h3>TactMaps</h3>
+      <span>How few pins can you use to draw a room before the doorway disappears?</span>
+    </a>
+    <a href="projects/insight.html">
+      <span class="label">Accessibility</span>
+      <h3>InSight</h3>
+      <span>An experiment in reading a room number aloud from a picture of a sign.</span>
+    </a>
+    <a href="projects/riskyheat.html">
+      <span class="label">Urban data</span>
+      <h3>RiskyHeat</h3>
+      <span>Compare five boroughs by summer heat, social vulnerability and access to cooling.</span>
+    </a>
   </section>
+  <section>
+    <h2 id="plans">Plans</h2>
+    <a href="projects/campus-new-tab.html">
+      <span class="label">Campus tools</span>
+      <h3>Campus New Tab</h3>
+      <span>A shortcut to the Princeton sites I keep looking up between classes.</span>
+    </a>
+    <a href="projects/3d-campus-walkthrough.html">
+      <span class="label">Campus tools</span>
+      <h3>3D Campus Walkthrough</h3>
+      <span>Can a few phone photos help someone find their way into an unfamiliar building?</span>
+    </a>
+  </section>
+</div>
+<script>
+  const filter = document.querySelector('select')
+  filter.parentElement.hidden = false
+  filter.onchange = () => {
+    let count = 0
+    for (const group of document.querySelectorAll('.archive section')) {
+      for (const row of group.querySelectorAll('a')) {
+        row.hidden = !!filter.selectedIndex && row.firstElementChild.textContent !== filter.value
+        if (!row.hidden) count++
+      }
+      group.hidden = !group.querySelector('a:not([hidden])')
+    }
+    document.querySelector('[role=status]').textContent = count + (count === 1 ? ' project' : ' projects')
+  }
+  window.addEventListener('pageshow', filter.onchange)
+</script>
 </main>
-<footer>© 2026 Jackson Chen</footer>
+<footer>
+  <a href="mailto:Jacksonc2630@gmail.com">Jacksonc2630@gmail.com ↗</a>
+  <a href="https://github.com/Jacksonc2630">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/jacksonc2630/">LinkedIn ↗</a>
+  <a href="#">Back to top ↑</a>
+</footer>
 </body>
 </html>
