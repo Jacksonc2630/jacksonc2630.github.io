@@ -6,7 +6,7 @@ I write about building assistive tools, studying heat exposure and making softwa
 
 ## How the site works
 
-GitHub Pages serves static HTML. Custom CSS uses Grid and Flexbox for the page layouts, system fonts for type and scroll-driven animations for subtle fades. The covers are original SVG illustrations. Small vanilla JavaScript scripts handle the project filter, mouse trail and interactive Canvas 2D terrain. The reading experience works with JavaScript disabled.
+GitHub Pages serves static HTML. Custom CSS uses Grid and Flexbox for the page layouts, system fonts for type and scroll-driven animations for subtle fades. Vanilla JavaScript handles the project filter, mouse trail and theme switch. The default follows the device theme. A manual selection is saved in local storage. The reading experience works with JavaScript disabled.
 
 The site has no build step, framework or package install. The individual projects use other tools, including Python, R and Arduino C++. Their source lives in the repositories linked from each story.
 
@@ -18,7 +18,6 @@ The site has no build step, framework or package install. The individual project
 | `projects.html` | Topic filter and project index |
 | `projects/` | One HTML page per story or prototype, plus legacy numbered redirects |
 | `assets/images/` | Research figures and prototype photos grouped by project |
-| `assets/illustrations/` | Site mark and project covers |
 | `assets/styles/` and `assets/scripts/` | Shared design and interactions |
 | `documents/` | Public résumé |
 | `docs/` | GitHub profile copy and project review links |

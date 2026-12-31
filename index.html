@@ -3,79 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jackson Chen — Projects &amp; field notes</title>
+  <title>Jackson Chen | Portfolio</title>
   <meta name="description" content="Princeton computer science student building assistive tools, studying urban heat and writing about the work.">
   <link rel="stylesheet" href="assets/styles/journal.css">
-  <link rel="icon" href="assets/illustrations/mark.svg">
-  <script defer src="assets/scripts/journal.js"></script>
+  <link rel="icon" href="assets/mark.svg">
+  <script src="assets/scripts/journal.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="bar">
-  <a class="brand" href="index.html"><img src="assets/illustrations/mark.svg" width="30" height="30" alt="">Jackson Chen</a>
+  <a class="brand" href="index.html">Jackson Chen</a>
   <nav aria-label="Main">
-    <a href="index.html#projects">Work</a>
-    <a href="projects.html">Index</a>
-    <a href="index.html#about">About</a>
+    <a href="index.html#projects">Selected work</a>
+    <a href="projects.html">All projects</a>
+    <a href="index.html#experience">Experience</a>
     <a href="documents/jackson-chen-resume.pdf">Résumé ↗</a>
   </nav>
+  <button id="theme" hidden>Dark mode</button>
 </header>
 <main id="main-content">
-<section class="intro">
-  <div>
-    <p class="label"><span class="dot"></span> Computer science · Princeton ’30</p>
-    <h1>Jackson Chen<span>.</span></h1>
-    <p class="bio">I’m building tools to make signs and floor plans easier to read. I also study who gets hit hardest by extreme heat.</p>
-    <div class="links">
-      <a href="https://github.com/Jacksonc2630">GitHub ↗</a>
-      <a href="https://www.linkedin.com/in/jacksonc2630/">LinkedIn ↗</a>
-      <a href="mailto:Jacksonc2630@gmail.com">Email ↗</a>
-    </div>
+<section class="intro" id="about">
+  <h1>Jackson Chen</h1>
+  <p id="education">I’m a first-generation computer science student at Princeton. I work on <strong>HoagiePlan</strong>, the course planner used by over 1,000 students here. I built the time filters and calendar controls so students can plan classes around the rest of their week.</p>
+  <p id="in-development">I’m also exploring how to make floor plans readable by touch. My <a href="projects/tactmaps.html">TactMaps</a> simulator lets me see what happens to a doorway when I shrink a room to 32 pins.</p>
+  <div class="links">
+    <a href="https://github.com/Jacksonc2630">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/jacksonc2630/">LinkedIn ↗</a>
+    <a href="mailto:Jacksonc2630@gmail.com">Email ↗</a>
   </div>
-  <button class="terrain" hidden aria-label="Generate another terrain illustration">
-    <canvas width="1200" height="760"></canvas>
-    <span class="label">Fig. <b>01</b> &nbsp; / &nbsp; Terrain study &nbsp; ↻</span>
-  </button>
-  <script defer src="assets/scripts/terrain.js"></script>
 </section>
 <section id="projects">
   <div class="heading"><h2>Selected work</h2><a href="projects.html">All projects →</a></div>
-  <div class="covers">
-    <a class="cover" href="projects/native-lands-heat-exposure.html">
-      <div><img src="assets/illustrations/ridges.svg" alt="" width="600" height="360"></div>
-      <p class="label">01 &nbsp; / &nbsp; Climate research</p>
-      <h3>Heat on Native lands <span>↗</span></h3>
-      <p>I compared 39 years of heat records with state averages to see which local changes they missed.</p>
-    </a>
-    <a class="cover" href="projects/nyc-heat-vulnerability.html">
-      <div><img src="assets/illustrations/city.svg" alt="" width="600" height="360"></div>
-      <p class="label">02 &nbsp; / &nbsp; Urban data</p>
-      <h3>Where New York cools down <span>↗</span></h3>
-      <p>I put cooling centers and green spaces on the map alongside estimates of summer heat across NYC.</p>
-    </a>
-    <a class="cover" href="projects/cogo.html">
-      <div><img src="assets/illustrations/helmet.svg" alt="" width="600" height="360"></div>
-      <p class="label">03 &nbsp; / &nbsp; Embedded systems</p>
-      <h3>COGO <span>↗</span></h3>
-      <p>I wrote the firmware for a watch and hard hat so construction workers could check distance and hear an impact alert.</p>
-    </a>
-  </div>
+  <a class="story" href="projects/native-lands-heat-exposure.html">
+    <div>
+      <span>2025–2026</span> · NYC Spark Lab
+      <h3>Heat exposure on Native lands</h3>
+      <p>How much change can a state average hide? I used R to compare 39 years of heat records across Native territories and the states around them.</p>
+    </div>
+    <img src="assets/images/native-lands/state-comparison.webp" alt="Map comparing heat trends with surrounding states">
+  </a>
+  <a class="story" href="projects/nyc-heat-vulnerability.html">
+    <div>
+      <span>2025–2026</span> · Independent research
+      <h3>Where can New Yorkers cool down?</h3>
+      <p>I built a Python pipeline to map cooling centers, green spaces and summer heat. I wanted to see which neighborhoods might need more places to cool off.</p>
+    </div>
+    <img src="assets/images/nyc-heat/composite-index.webp" alt="Heat vulnerability across New York City">
+  </a>
+  <a class="story" href="projects/cogo.html">
+    <div>
+      <span>2024</span> · First place, NYU Tandon IESOSC mini hackathon
+      <h3>COGO, a watch and hard hat for construction workers</h3>
+      <p>Our team wanted workers to check a distance at a glance. I wrote the Arduino code for the watch display and the helmet’s impact alert.</p>
+    </div>
+    <img src="assets/images/cogo/watch.webp" alt="Our watch prototype worn on a wrist">
+  </a>
 </section>
-<section id="in-development" class="split">
-  <h2>On my desk</h2>
-  <div>
-    <p>At Hoagie.io, I work on HoagiePlan, a course planner used by over 1,000 Princeton students. I built the time filters and calendar controls that let students block off time before picking classes. Our stack includes React, Next.js, TypeScript, Django and PostgreSQL.</p>
-    <p>One question I’ve been working on in <a href="projects/tactmaps.html">TactMaps</a> is how to keep a doorway recognizable when a floor plan shrinks to just 32 pins.</p>
-    <a href="projects.html#ongoing-heading">Browse the notebook →</a>
-  </div>
-</section>
-<section id="about" class="split">
-  <h2>About me</h2>
-  <div>
-    <p id="education">I’m a first-generation student studying computer science at Princeton. Growing up, I often couldn’t get the tools I wanted to use. That’s one reason I’m interested in what people can do with hardware they already have.</p>
-    <p id="experience">At NYC Spark Lab, I led the analysis for our heat exposure study and presented the findings at an ISEF-affiliated fair. At NYU mLab, I matched network traffic to iOS apps and evaluated machine learning models for RouterSense.AI.</p>
-    <p id="skills">I use R for maps, C++ for hardware, and Python and TypeScript for prototypes. <a href="documents/jackson-chen-resume.pdf">Full résumé ↗</a></p>
-  </div>
+<section id="experience">
+  <h2>Experience</h2>
+  <h3>Hoagie.io <small>Sep 2026 – present</small></h3>
+  <p>Full-stack developer on HoagiePlan. I test for scheduling conflicts and work with React, Next.js, TypeScript, Django and PostgreSQL.</p>
+  <h3>NYC Spark Lab <small>May 2025 – Jun 2026</small></h3>
+  <p>I led the computational analysis for our heat study, automated population estimates from 21 years of WorldPop data and presented our results at an ISEF-affiliated fair.</p>
+  <h3>NYU mLab <small>Apr – Jul 2025</small></h3>
+  <p>I volunteered on RouterSense.AI, matching network activity to iOS apps and evaluating machine learning models.</p>
+  <p id="skills"><a href="documents/jackson-chen-resume.pdf">Education and technical skills ↗</a></p>
 </section>
 </main>
 <footer>
