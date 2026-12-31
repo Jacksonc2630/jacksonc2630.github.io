@@ -184,3 +184,8 @@ pre { text-align: center; padding: 28px 0; background: var(--rule); font-size: c
 table { width: 100%; font-size: clamp(13px,3.5vw,17px); border-collapse: collapse; font-variant-numeric: tabular-nums }
 th,td { border-bottom: 1px solid var(--rule); text-align: right; padding: 10px 0 }
 th:first-child { text-align: left }
+.pins { padding: 20px; margin-top: 24px; background: var(--tint); border-radius: 6px }
+.pins input { vertical-align: middle; accent-color: var(--accent) }
+.pins > div { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 18px; font: 15px var(--mono) }
+.pins pre { margin: 0; padding: 12px 0; background: none; color: var(--accent); font-size: clamp(18px,3vw,24px) }
+.pins output { display: block; margin-top: 12px }
