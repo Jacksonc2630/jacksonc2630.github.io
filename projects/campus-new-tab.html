@@ -1,42 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Campus New Tab | Jackson Chen</title>
-  <meta name="description" content="Campus New Tab, a planned project by Jackson Chen.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../docs/website-materials/site.css">
+  <meta name="description" content="I keep opening new tabs to look up the same campus links. I want my next tab to put them within reach.">
+  <link rel="stylesheet" href="../assets/styles/journal.css">
+  <script src="../assets/scripts/journal.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="../index.html">Jackson Chen</a>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Jackson Chen<span>_</span></a>
   <nav aria-label="Main">
-    <a href="../index.html#projects">Selected Work</a>
-    <a href="../projects.html">All Projects</a>
-    <a href="../docs/website-materials/resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a href="../index.html">Home</a>
+    <a href="../projects.html" aria-current="location">Projects</a>
+    <a href="../experience.html">Experience</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../documents/jackson-chen-resume.pdf">Résumé ↗</a>
   </nav>
+  <button id="theme" hidden>Dark mode</button>
 </header>
-<main>
-  <article class="project-brief">
-    <header class="hero">
-      <p><a href="../projects.html#ongoing">← Ongoing Projects</a></p>
-      <h1>Campus New Tab</h1>
-      <p class="project-note">Planned</p>
-      <p>I'd like to open one tab and find the campus tools I use every day, get to my calendar, or start a study playlist.</p>
-    </header>
-    <section>
-      <h2>First build</h2>
-      <p>A Chrome new-tab extension with shortcuts I can edit, a calendar link, and a button that opens lo-fi in its own tab. I’ll keep the settings on the device.</p>
-    </section>
-    <section>
-      <h2>How I’ll test it</h2>
-      <p>I’ll use it for a week and see which shortcuts save me time. If I keep looking up the same information, I’ll try one campus feed or API and compare it with simply linking to the source.</p>
-    </section>
-  </article>
+<main id="main-content">
+<article>
+  <header id="overview">
+    <p class="label"><a href="../projects.html#ongoing-heading">← All projects</a> / Campus tools / Planned</p>
+    <h1>Campus New Tab</h1>
+    <p class="lede">I keep opening new tabs to look up the same campus links. I want my next tab to put them within reach.</p>
+
+  </header>
+  <section>
+    <h2>A week of shortcuts</h2>
+    <p>I’ll start with a Chrome extension that saves shortcuts on my device, links to my calendar and opens a study playlist in its own tab.</p>
+    <p>After a week I’ll check which links I actually use. If I still open the same page just to check one detail, that’s the first thing I’ll try bringing into the tab.</p>
+  </section>
+</article>
 </main>
-<footer>© 2026 Jackson Chen</footer>
+<footer>
+  <a href="mailto:Jacksonc2630@gmail.com">Jacksonc2630@gmail.com ↗</a>
+  <a href="https://github.com/Jacksonc2630">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/jacksonc2630/">LinkedIn ↗</a>
+  <a href="#">Back to top ↑</a>
+</footer>
 </body>
 </html>
