@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Jackson Chen</title>
-  <meta name="description" content="Research, hardware, accessibility experiments and campus tools by Jackson Chen.">
+  <meta name="description" content="Filter finished work, prototypes and plans by type and skill.">
   <link rel="stylesheet" href="assets/journal.css">
-  <link rel="icon" href="assets/mark.svg">
   <script src="assets/journal.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="bar">
-  <a class="brand" href="index.html">Jackson Chen</a>
+  <a class="brand" href="index.html">Jackson Chen<span>_</span></a>
   <nav aria-label="Main">
-    <a href="index.html#projects">Selected work</a>
-    <a href="projects.html">All projects</a>
-    <a href="index.html#experience">Experience</a>
+    <a href="index.html">Home</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="experience.html">Experience</a>
+    <a href="blog.html">Blog</a>
     <a href="docs/website-materials/resume.pdf">Résumé ↗</a>
   </nav>
   <button id="theme" hidden>Dark mode</button>
@@ -24,83 +24,159 @@
 <main id="main-content">
 <div class="archive">
   <h1>Projects</h1>
-  <label hidden>Show by topic &nbsp;
-    <select>
-      <option>All topics</option>
-      <option>Climate research</option>
-      <option>Urban data</option>
-      <option>Embedded systems</option>
+  <div class="filters" hidden>
+    <label>Type <select id="type">
+      <option value="">All types</option>
+      <option>Research</option>
+      <option>Hardware</option>
+      <option>Software</option>
+      <option>Campus</option>
+    </select></label>
+    <label>Skill or tool <select id="skill">
+      <option value="">All skills</option>
+      <option>3D</option>
       <option>Accessibility</option>
-      <option>Campus tools</option>
-    </select>
-  </label>
-  <p role="status"></p>
+      <option>Arduino</option>
+      <option>C++</option>
+      <option>Census</option>
+      <option>Chrome</option>
+      <option>GIS</option>
+      <option>JavaScript</option>
+      <option>OLED</option>
+      <option>Python</option>
+      <option>R</option>
+      <option>WorldPop</option>
+    </select></label>
+    <button>Reset</button><span role="status"></span>
+  </div>
   <section>
     <h2 id="finished-heading">Finished work</h2>
-    <a href="projects/native-lands-heat-exposure.html">
-      <span class="label">Climate research</span>
-      <h3>Heat on Native lands</h3>
-      <span>I compared 39 years of heat records with state averages to see which local changes they missed.</span>
-    </a>
-    <a href="projects/nyc-heat-vulnerability.html">
-      <span class="label">Urban data</span>
-      <h3>Where New York cools down</h3>
-      <span>I put cooling centers and green spaces on the map alongside estimates of summer heat across NYC.</span>
-    </a>
-    <a href="projects/cogo.html">
-      <span class="label">Embedded systems</span>
-      <h3>COGO</h3>
-      <span>Our team built a watch and a hard hat. I wrote the firmware, starting with a single button for checking distance.</span>
-    </a>
+    <div class="cards">
+    <div class="project" data-type="Research">
+      <a class="project-link" href="projects/native-lands-heat-exposure.html">
+        <img src="projects/assets/native-panel-09.webp" alt="" width="420" height="215">
+        <div class="copy">
+          <span class="label">Climate research</span>
+          <h3>Heat on Native lands ↗</h3>
+          <p>I compared 39 years of heat records with state averages to see which local changes they missed.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>R · GIS · WorldPop</span>
+        <a href="https://github.com/Jacksonc2630/HazardousHeatExposureinNativeLands">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project" data-type="Research">
+      <a class="project-link" href="projects/nyc-heat-vulnerability.html">
+        <img src="projects/assets/nyc-composite-index.webp" alt="" width="420" height="215">
+        <div class="copy">
+          <span class="label">Urban data</span>
+          <h3>Where New York cools down ↗</h3>
+          <p>I put cooling centers and green spaces on the map alongside estimates of summer heat across NYC.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>Python · GIS · Census</span>
+        <a href="https://github.com/Jacksonc2630/AccessUrbanHeatAdaptationNYC">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project" data-type="Hardware">
+      <a class="project-link" href="projects/cogo.html">
+        <img src="projects/assets/cogo-watch.webp" alt="" width="420" height="215">
+        <div class="copy">
+          <span class="label">Embedded systems</span>
+          <h3>COGO ↗</h3>
+          <p>Our team built a watch and a hard hat. I wrote the firmware, starting with a single button for checking distance.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>C++ · Arduino · OLED</span>
+        <a href="https://github.com/Jacksonc2630/ConstructionWorkersOnTheGo">GitHub ↗</a>
+      </div>
+    </div>
+    </div>
   </section>
   <section>
     <h2 id="ongoing-heading">Prototypes</h2>
-    <a href="projects/tactmaps.html">
-      <span class="label">Accessibility</span>
-      <h3>TactMaps</h3>
-      <span>How few pins can you use to draw a room before the doorway disappears?</span>
-    </a>
-    <a href="projects/insight.html">
-      <span class="label">Accessibility</span>
-      <h3>InSight</h3>
-      <span>An experiment in reading a room number aloud from a picture of a sign.</span>
-    </a>
-    <a href="projects/riskyheat.html">
-      <span class="label">Urban data</span>
-      <h3>RiskyHeat</h3>
-      <span>Compare five boroughs by summer heat, social vulnerability and access to cooling.</span>
-    </a>
+    <div class="cards">
+    <div class="project" data-type="Software">
+      <a class="project-link" href="projects/tactmaps.html">
+        
+        <div class="copy">
+          <span class="label">Accessibility</span>
+          <h3>TactMaps ↗</h3>
+          <p>How few pins can you use to draw a room before the doorway disappears?</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>Python · Accessibility</span>
+        <a href="https://github.com/Jacksonc2630/TactMaps">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project" data-type="Software">
+      <a class="project-link" href="projects/insight.html">
+        
+        <div class="copy">
+          <span class="label">Accessibility</span>
+          <h3>InSight ↗</h3>
+          <p>An experiment in reading a room number aloud from a picture of a sign.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>JavaScript · Accessibility</span>
+        <a href="https://github.com/Jacksonc2630/InSight">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project" data-type="Software">
+      <a class="project-link" href="projects/riskyheat.html">
+        
+        <div class="copy">
+          <span class="label">Urban data</span>
+          <h3>RiskyHeat ↗</h3>
+          <p>Compare five boroughs by summer heat, social vulnerability and access to cooling.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>JavaScript · GIS</span>
+        <a href="https://github.com/Jacksonc2630/RiskyHeat">GitHub ↗</a>
+      </div>
+    </div>
+    </div>
   </section>
   <section>
     <h2 id="plans">Plans</h2>
-    <a href="projects/campus-new-tab.html">
-      <span class="label">Campus tools</span>
-      <h3>Campus New Tab</h3>
-      <span>A shortcut to the Princeton sites I keep looking up between classes.</span>
-    </a>
-    <a href="projects/3d-campus-walkthrough.html">
-      <span class="label">Campus tools</span>
-      <h3>3D Campus Walkthrough</h3>
-      <span>Can a few phone photos help someone find their way into an unfamiliar building?</span>
-    </a>
+    <div class="cards">
+    <div class="project" data-type="Campus">
+      <a class="project-link" href="projects/campus-new-tab.html">
+        
+        <div class="copy">
+          <span class="label">Campus tools</span>
+          <h3>Campus New Tab ↗</h3>
+          <p>A shortcut to the Princeton sites I keep looking up between classes.</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>Chrome</span>
+        
+      </div>
+    </div>
+    <div class="project" data-type="Campus">
+      <a class="project-link" href="projects/3d-campus-walkthrough.html">
+        
+        <div class="copy">
+          <span class="label">Campus tools</span>
+          <h3>3D Campus Walkthrough ↗</h3>
+          <p>Can a few phone photos help someone find their way into an unfamiliar building?</p>
+        </div>
+      </a>
+      <div class="meta">
+        <span>3D</span>
+        
+      </div>
+    </div>
+    </div>
   </section>
 </div>
-<script>
-  const filter = document.querySelector('select')
-  filter.parentElement.hidden = false
-  filter.onchange = () => {
-    let count = 0
-    for (const group of document.querySelectorAll('.archive section')) {
-      for (const row of group.querySelectorAll('a')) {
-        row.hidden = !!filter.selectedIndex && row.firstElementChild.textContent !== filter.value
-        if (!row.hidden) count++
-      }
-      group.hidden = !group.querySelector('a:not([hidden])')
-    }
-    document.querySelector('[role=status]').textContent = count + (count === 1 ? ' project' : ' projects')
-  }
-  window.addEventListener('pageshow', filter.onchange)
-</script>
 </main>
 <footer>
   <a href="mailto:Jacksonc2630@gmail.com">Jacksonc2630@gmail.com ↗</a>

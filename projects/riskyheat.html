@@ -6,17 +6,17 @@
   <title>RiskyHeat | Jackson Chen</title>
   <meta name="description" content="If I ranked boroughs by summer heat alone, which places would I overlook? I built this comparison to put temperatures and vulnerability scores side by side.">
   <link rel="stylesheet" href="../assets/journal.css">
-  <link rel="icon" href="../assets/mark.svg">
   <script src="../assets/journal.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="bar">
-  <a class="brand" href="../index.html">Jackson Chen</a>
+  <a class="brand" href="../index.html">Jackson Chen<span>_</span></a>
   <nav aria-label="Main">
-    <a href="../index.html#projects">Selected work</a>
-    <a href="../projects.html">All projects</a>
-    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html">Home</a>
+    <a href="../projects.html" aria-current="location">Projects</a>
+    <a href="../experience.html">Experience</a>
+    <a href="../blog.html">Blog</a>
     <a href="../docs/website-materials/resume.pdf">Résumé ↗</a>
   </nav>
   <button id="theme" hidden>Dark mode</button>
@@ -46,6 +46,7 @@
     <p id="data">I used modeled wet-bulb globe temperature (WBGT) from my <a href="nyc-heat-vulnerability.html">NYC study</a>. The index also accounts for social vulnerability and cooling resources. It ranks places within this dataset. <a href="https://github.com/Jacksonc2630/AccessUrbanHeatAdaptationNYC/blob/8fa2ecbed50ff8a429c447a30a5fdc0e25caa43d/Outputs/Statistics/borough_summary.csv">Study data ↗</a></p>
     <p id="plan">Forecasting is on hold. My first test would be whether a model beats simply assuming tomorrow will be like today, using a summer it hasn’t seen.</p>
   </section>
+  <p class="related"><a href="../blog/boroughs.html">From the blog · Two ways to rank the same five boroughs →</a></p>
 </article>
 </main>
 <footer>
