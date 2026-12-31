@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why the work light needs two thresholds | Jackson Chen</title>
+  <meta name="description" content="A tiny change in a sensor reading can make a light flicker. Here’s the fix I used on COGO.">
+  <link rel="stylesheet" href="../assets/styles/journal.css">
+  <script src="../assets/scripts/journal.js"></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Jackson Chen<span>_</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">Home</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../experience.html">Experience</a>
+    <a href="../blog.html" aria-current="location">Blog</a>
+    <a href="../documents/jackson-chen-resume.pdf">Résumé ↗</a>
+  </nav>
+  <button id="theme" hidden>Dark mode</button>
+</header>
+<main id="main-content">
+<article>
+  <header>
+    <a class="label" href="../blog.html">← Blog</a>
+    <h1>Why the work light needs two thresholds</h1>
+    <p class="lede">A tiny change in a sensor reading can make a light flicker. Here’s the fix I used on COGO.</p>
+  </header>
+  <section>
+    <p>Suppose a watch turns on its light whenever the brightness reading drops below 50. Now put it in a dim room. The sensor reads 49, 51, 49, 51. You’ve built a blinking light without writing a blink function.</p>
+    <p>On COGO I averaged the last ten readings. That smooths out short spikes, but a slowly changing average can still cross the same threshold over and over.</p>
+    <p>The second change was giving the light a little memory. Imagine switching it on below 45 and off above 55. Anywhere between those values, leave it alone. Those numbers are just an example. The important part is that the previous state matters.</p>
+    <p>That gap is called hysteresis. I like this example because you can explain the whole behavior with one question. Was the light already on?</p>
+    <p><a href="../projects/cogo.html">See the project · COGO →</a></p>
+  </section>
+</article>
+</main>
+<footer>
+  <a href="mailto:Jacksonc2630@gmail.com">Jacksonc2630@gmail.com ↗</a>
+  <a href="https://github.com/Jacksonc2630">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/jacksonc2630/">LinkedIn ↗</a>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
