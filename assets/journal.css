@@ -93,3 +93,37 @@ main > section + section { border-top: 1px solid var(--rule); padding: 55px 0 70
   .trace { position: fixed; inset: 0 auto auto 0; pointer-events: none; z-index: 10; background: var(--orange); border-radius: 50% }
 }
 @media print { * { animation: none !important } .trace, .terrain { display: none } }
+
+/* Long-form stories and shorter notebook entries */
+article { width: min(100%, 740px); margin: 72px auto; overflow-wrap: anywhere }
+article header { padding-bottom: 44px }
+article h1, .archive h1 { font-size: clamp(2.65rem,6vw,4.7rem); margin: 22px 0 }
+.lede { font: 1.4rem/1.45 var(--serif); color: #464642; margin-bottom: 18px }
+article section { padding: 38px 0; border-top: 1px solid var(--rule) }
+article h2, .archive h2 { font-size: 2rem }
+article section p { margin-top: 20px; font-size: 1.1rem; line-height: 1.7 }
+figure { margin: 28px 0 }
+figure img { width: 100%; display: block; border-radius: 4px; cursor: zoom-in }
+figcaption, caption { color: #575750; font-size: .87rem; margin-top: 10px }
+.gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; align-items: center }
+.gallery img { max-height: 390px; object-fit: contain }
+details { margin-top: 20px; padding: 12px 0; border-top: 1px solid var(--rule) }
+summary { cursor: pointer }
+pre { text-align: center; padding: 28px 0; background: #ffdc74; font-size: clamp(16px,4vw,26px) }
+table { width: 100%; font-size: clamp(13px,3.5vw,17px); border-collapse: collapse; font-variant-numeric: tabular-nums }
+th,td { border-bottom: 1px solid var(--rule); text-align: right; padding: 10px 0 }
+th:first-child { text-align: left }
+.archive { padding: 42px 0 80px }
+.archive select { background: transparent; font: inherit; color: inherit; padding: 6px; border: 1px solid }
+.archive [role=status] { display: inline; margin-left: 10px; color: #575750; font-size: .9rem }
+.archive h2 { margin: 50px 0 20px }
+.archive a { display: grid; grid-template-columns: 1fr 1.7fr 2fr; align-items: center; gap: 24px; text-decoration: none; border-top: 1px solid var(--rule); padding: 22px 0 }
+.archive a:hover h3 { text-decoration: underline }
+[hidden] { display: none !important }
+@media (max-width: 700px) {
+  .gallery,.archive a { grid-template-columns: 1fr; gap: 10px }
+  .archive [role=status] { display: block; margin: 12px 0 }
+  article { margin: 40px auto }
+  .lede { font-size: 1.24rem }
+  .gallery figure { margin: 16px 0 }
+}
