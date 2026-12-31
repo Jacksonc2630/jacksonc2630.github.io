@@ -97,7 +97,7 @@ h2 { font-size: clamp(1.5rem,3vw,2rem); font-weight: 680 }
 .copy h3 { margin: 8px 0 12px }
 .copy p,.post p { color: var(--muted); font-size: .95rem; line-height: 1.55 }
 .meta { display: flex; flex-wrap: wrap; gap: 6px; justify-content: space-between; border-top: 1px solid var(--rule); margin: 0 20px; padding: 15px 0 }
-#experience,.archive,.reading { padding: 60px 0 80px }
+#writing,.archive,.reading { padding: 60px 0 80px }
 .reading { width: min(100%,820px); margin: auto }
 .reading h1,.archive h1 { margin: 0 0 32px; font-size: clamp(2.4rem,5vw,3.6rem) }
 .reading summary { font-size: 1.35rem; font-weight: 650 }
