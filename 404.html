@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Jackson Chen</title>
-  <link rel="stylesheet" href="/docs/website-materials/site.css">
+  <link rel="stylesheet" href="/assets/styles/journal.css">
   <script>
     const oldPath = location.pathname;
     const numberedPages = {
@@ -16,14 +16,52 @@
       Six: 'tactmaps'
     };
     const oldNumberedPage = oldPath.match(/^\/Projects\/(One|Two|Three|Four|Five|Six)\.html$/);
-    let destination;
+    const previousFiles = {
+      "/projects/assets/cogo-helmet.webp": "/assets/images/cogo/helmet.webp",
+      "/projects/assets/cogo-watch.webp": "/assets/images/cogo/watch.webp",
+      "/projects/assets/native-panel-05.webp": "/assets/images/native-lands/person-days-ranked.webp",
+      "/projects/assets/native-panel-06.webp": "/assets/images/native-lands/mean-heat-days.webp",
+      "/projects/assets/native-panel-07.webp": "/assets/images/native-lands/annual-disparity.webp",
+      "/projects/assets/native-panel-08.webp": "/assets/images/native-lands/heat-day-trends.webp",
+      "/projects/assets/native-panel-09.webp": "/assets/images/native-lands/state-comparison.webp",
+      "/projects/assets/native-panel-10.webp": "/assets/images/native-lands/arizona.webp",
+      "/projects/assets/native-panel-11.webp": "/assets/images/native-lands/california.webp",
+      "/projects/assets/native-panel-12.webp": "/assets/images/native-lands/colorado.webp",
+      "/projects/assets/native-panel-13.webp": "/assets/images/native-lands/kansas.webp",
+      "/projects/assets/native-panel-14.webp": "/assets/images/native-lands/michigan.webp",
+      "/projects/assets/native-panel-15.webp": "/assets/images/native-lands/minnesota.webp",
+      "/projects/assets/native-panel-16.webp": "/assets/images/native-lands/missouri.webp",
+      "/projects/assets/native-panel-17.webp": "/assets/images/native-lands/montana.webp",
+      "/projects/assets/native-panel-18.webp": "/assets/images/native-lands/new-mexico.webp",
+      "/projects/assets/native-panel-19.webp": "/assets/images/native-lands/north-carolina.webp",
+      "/projects/assets/native-panel-20.webp": "/assets/images/native-lands/north-dakota.webp",
+      "/projects/assets/native-panel-21.webp": "/assets/images/native-lands/oklahoma.webp",
+      "/projects/assets/native-panel-22.webp": "/assets/images/native-lands/south-dakota.webp",
+      "/projects/assets/native-panel-23.webp": "/assets/images/native-lands/utah.webp",
+      "/projects/assets/native-panel-24.webp": "/assets/images/native-lands/washington.webp",
+      "/projects/assets/native-panel-25.webp": "/assets/images/native-lands/wisconsin.webp",
+      "/projects/assets/nyc-adaptive-capacity.webp": "/assets/images/nyc-heat/adaptive-capacity.webp",
+      "/projects/assets/nyc-component-relationships.webp": "/assets/images/nyc-heat/component-relationships.webp",
+      "/projects/assets/nyc-composite-index.webp": "/assets/images/nyc-heat/composite-index.webp",
+      "/projects/assets/nyc-cooling-locations.webp": "/assets/images/nyc-heat/cooling-locations.webp",
+      "/projects/assets/nyc-green-locations.webp": "/assets/images/nyc-heat/green-locations.webp",
+      "/projects/assets/nyc-historical-redlining.webp": "/assets/images/nyc-heat/historical-redlining.webp",
+      "/projects/assets/nyc-july-heat.webp": "/assets/images/nyc-heat/july-heat.webp",
+      "/projects/assets/nyc-social-vulnerability.webp": "/assets/images/nyc-heat/social-vulnerability.webp",
+      "/projects/assets/nyc-summer-heat.webp": "/assets/images/nyc-heat/summer-heat.webp",
+      "/projects/assets/nyc-urban-design.webp": "/assets/images/nyc-heat/urban-design.webp",
+      "/projects/assets/tribal-disparity.webp": "/assets/images/native-lands/overview/disparity.webp",
+      "/projects/assets/tribal-exposure.webp": "/assets/images/native-lands/overview/exposure.webp",
+      "/projects/assets/tribal-trends.webp": "/assets/images/native-lands/overview/trends.webp",
+      "/docs/website-materials/resume.pdf": "/documents/jackson-chen-resume.pdf"
+    };
+    let destination = previousFiles[oldPath.replace('/Projects/', '/projects/')];
 
     if (oldPath === '/Resume.pdf') {
-      destination = '/docs/website-materials/resume.pdf';
+      destination = '/documents/jackson-chen-resume.pdf';
     } else if (oldNumberedPage) {
       destination = '/projects/' + numberedPages[oldNumberedPage[1]] + '.html';
-    } else if (/^\/Projects\/[a-z0-9-]+\.html$/.test(oldPath) ||
-               /^\/Projects\/assets\/[a-z0-9-]+\.webp$/.test(oldPath)) {
+    } else if (/^\/Projects\/[a-z0-9-]+\.html$/.test(oldPath)) {
       destination = oldPath.replace('/Projects/', '/projects/');
     }
 
@@ -34,9 +72,9 @@
 </head>
 <body>
   <main>
-    <header class="hero">
+    <header class="archive">
       <h1>Page not found</h1>
-      <p><a href="/">Portfolio</a> · <a href="/projects.html">All Projects</a> · <a href="/docs/website-materials/resume.pdf">Resume</a></p>
+      <p><a href="/">Portfolio</a> · <a href="/projects.html">All Projects</a> · <a href="/documents/jackson-chen-resume.pdf">Resume</a></p>
     </header>
   </main>
 </body>
