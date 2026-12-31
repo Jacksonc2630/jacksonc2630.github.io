@@ -41,3 +41,54 @@ document.addEventListener('pointermove', event => {
   dot.animate([{opacity: .6}, {opacity: 0, transform: 'scale(.1)'}], 145)
     .onfinish = () => dot.remove()
 })
+
+document.addEventListener('DOMContentLoaded', () => {
+  const dialog = document.querySelector('dialog')
+  if (dialog?.showModal) {
+    for (const node of document.querySelectorAll('.node')) {
+      node.setAttribute('aria-haspopup', 'dialog')
+      node.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        event.preventDefault()
+        dialog.querySelector('h2').textContent = node.querySelector('strong').textContent
+        dialog.querySelector('p').textContent = node.dataset.description
+        dialog.querySelector('a').href = node.href
+        dialog.showModal()
+      })
+    }
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return
+      const rect = dialog.getBoundingClientRect()
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close()
+    })
+  }
+
+  const filters = document.querySelector('.filters')
+  if (!filters) return
+  filters.hidden = false
+  const type = filters.querySelector('#type')
+  const skill = filters.querySelector('#skill')
+  function refresh() {
+    let count = 0
+    for (const group of document.querySelectorAll('.archive section')) {
+      for (const item of group.querySelectorAll('.project')) {
+        const stack = item.querySelector('.meta span').textContent.split(' · ')
+        item.hidden = !!((type.value && type.value !== item.dataset.type) ||
+          (skill.value && !stack.includes(skill.value)))
+        if (!item.hidden) count++
+      }
+      group.hidden = !group.querySelector('.project:not([hidden])')
+    }
+    filters.querySelector('[role=status]').textContent = count
+      ? count + (count === 1 ? ' project' : ' projects')
+      : 'No matches. Try a different type or skill.'
+  }
+  filters.addEventListener('change', refresh)
+  filters.querySelector('button').addEventListener('click', () => {
+    type.selectedIndex = skill.selectedIndex = 0
+    refresh()
+  })
+  window.addEventListener('pageshow', refresh)
+  refresh()
+})
